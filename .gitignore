@@ -1,0 +1,68 @@
+# ==================== 模型文件 ====================
+# 排除 model 目录下的所有模型参数文件
+model/
+models/
+*.pth
+*.pt
+*.ckpt
+*.bin
+*.safetensors
+
+# ==================== Python ====================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# ==================== 虚拟环境 ====================
+venv/
+env/
+ENV/
+.venv
+
+# ==================== IDE ====================
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# ==================== 数据文件 ====================
+data/*.png
+data/*.jpg
+data/*.jpeg
+data/*.pdf
+data/*.xlsx
+# 保留 data 目录结构但忽略文件
+# data/
+
+# ==================== Jupyter Notebook ====================
+.ipynb_checkpoints
+*.ipynb
+
+# ==================== 日志与临时文件 ====================
+*.log
+*.cache
+*.tmp
+.DS_Store
+Thumbs.db
+search_result.png
+
+# ==================== Milvus ====================
+# Milvus 数据和配置（根据需要调整）
